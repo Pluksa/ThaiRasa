@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+line-bot-sdk
+attacut
+pandas
+scikit-learn
+gunicorn  # Render ใช้ gunicorn ในการรัน production
